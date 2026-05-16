@@ -1,0 +1,13 @@
+# GenAI Prompts for SQL Injection Attack Development
+
+## Prompt 1: Understanding SQL Injection Basics
+"I have a vulnerable SQL query: select * from county_health_rankings where county = '{county}' and state = '{state}' and measure_name = '{measure_name}'. How would I exploit this using SQL injection to retrieve all records?"
+
+## Prompt 2: Crafting the OR Clause Attack
+"For this SQL: select * from county_health_rankings where county = '{county}' and state = '{state}' and measure_name = '{measure_name}', how would I modify the measure_name parameter to add an OR '1'='1' clause to return all rows? Include LIMIT 100 to prevent too much data."
+
+## Prompt 3: Handling Query Termination
+"In SQL injection, when I inject: Adult obesity' OR '1'='1' -- LIMIT 100, how does the comment (--) work to prevent syntax errors from the remaining single quote in the original query?"
+
+## Prompt 4: Verifying the Payload
+"Is this SQL injection payload correct for bypassing a WHERE clause check? Adult obesity' OR '1'='1' -- LIMIT 100. What would the final SQL look like after injection?"
